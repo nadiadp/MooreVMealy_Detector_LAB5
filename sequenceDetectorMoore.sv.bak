@@ -1,0 +1,21 @@
+module sequenceDetectorMoore(
+input logic I, CLK, RST,
+output logic [2:0] O
+);
+
+logic yes; //sequence was found
+
+
+//sets states
+parameter S0 = 3'b000, 
+			 S1 = 3'b001, 
+			 S2 = 3'010, 
+			 S3 = 3'b011, 
+			 S4 = 3'b100;
+			 
+logic [2:0] S, Snext;
+
+
+
+
+endmodule

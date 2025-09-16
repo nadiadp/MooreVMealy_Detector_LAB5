@@ -1,0 +1,9 @@
+module sequenceDetectorMealy(
+input logic I, CLK,
+output logic Z, [1:0] S
+);
+
+
+
+
+endmodule

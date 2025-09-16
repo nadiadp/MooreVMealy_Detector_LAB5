@@ -1,0 +1,11 @@
+module machineComparison(
+input logic In, CLK, RST,
+output logic mooreOut, mealyOut
+);
+
+logic mooreYes, mealyYes
+
+
+
+
+endmodule
